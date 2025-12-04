@@ -1,0 +1,6 @@
+{
+    "include": ["./node_modules/cypress", "cypress/**/*.js"],
+    "compilerOptions": {
+        // Add your compiler options here if needed
+    }
+}
